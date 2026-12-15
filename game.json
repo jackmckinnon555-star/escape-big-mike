@@ -1,0 +1,43 @@
+{
+ "schemaVersion": 1,
+ "slug": "escape-big-mike",
+ "title": "Spooky Season (Escape Big Mike)",
+ "genre": "G14",
+ "pack": "anomaly-horror",
+ "ipRoute": "original",
+ "maturityTarget": "Mild",
+ "group": {"id": 129038546, "name": "Do It Different Studios"},
+ "environments": {
+  "staging": {
+   "universeId": 10770892883,
+   "placeId": 133834905748007,
+   "expectedVisibility": "PRIVATE",
+   "studioApiAccess": true,
+   "credential": {"service": "rbx-factory/escape-big-mike/staging", "username": "opencloud"},
+   "expectedScopes": [
+    "universe-places:write",
+    "universe.place.luau-execution-session:read",
+    "universe.place.luau-execution-session:write",
+    "game-pass:read",
+    "game-pass:write",
+    "developer-product:read",
+    "developer-product:write"
+   ]
+  },
+  "production": {
+   "universeId": 10772075445,
+   "placeId": 76457337143434,
+   "expectedVisibility": "PRIVATE",
+   "studioApiAccess": false,
+   "credential": {"service": "rbx-factory/escape-big-mike/production", "username": "opencloud"},
+   "expectedScopes": [
+    "game-pass:read",
+    "game-pass:write",
+    "developer-product:read",
+    "developer-product:write"
+   ]
+  }
+ },
+ "monetization": {"productsFile": "src/shared/Config/Products.json", "paidRandom": false, "syncEnvs": ["staging", "production"]},
+ "rojo": {"project": "default.project.json", "servePlaceIds": [0, 133834905748007], "port": 34880}
+}

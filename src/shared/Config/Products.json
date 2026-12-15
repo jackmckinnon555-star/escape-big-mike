@@ -1,0 +1,78 @@
+{
+ "schemaVersion": 2,
+ "note": "Robux items. Ids are per environment (ids.staging / ids.production; resolved by Shared.ProductCatalog + Shared.Env from game.GameId vs Config/Universes.json) and 0 until the owner approves prices and the items are created. With id 0, Studio simulates the purchase through the real grant path and live servers say 'Coming soon'. Prices in Robux. Cosmetic + convenience only: nothing sells the Big Mike role or a better chance at it, and there are no paid random items (PolicyGate.CanSellPaidRandom is the switch any future one must pass). The Lune spec tests/lune/catalog.spec.luau checks this file.",
+ "passes": {
+  "Vip": {
+   "ids": {
+    "staging": 2039577621,
+    "production": 2041718762
+   },
+   "price": 499,
+   "name": "VIP",
+   "blurb": "+25% Candy forever, a gold VIP tag in the lobby, the Inferno Pumpkin mask and the VIP Gold flashlight",
+   "icon": "marketing/out/pass-vip.png"
+  },
+  "DoubleCandy": {
+   "ids": {
+    "staging": 2036319934,
+    "production": 2040017118
+   },
+   "price": 199,
+   "name": "2x Candy",
+   "blurb": "Double every Candy reward, forever",
+   "icon": "marketing/out/pass-2x-candy.png"
+  },
+  "MaskPack": {
+   "ids": {
+    "staging": 2036361885,
+    "production": 2038205309
+   },
+   "price": 299,
+   "name": "Monster Pack",
+   "blurb": "The Wraith mask for Big Mike and the Spectral trail",
+   "icon": "marketing/out/pass-monster-pack.png"
+  }
+ },
+ "products": {
+  "Candy500": {
+   "ids": {
+    "staging": 3719577976,
+    "production": 3720326163
+   },
+   "price": 49,
+   "name": "500 Candy",
+   "candy": 500,
+   "blurb": "A handful of Candy"
+  },
+  "Candy1500": {
+   "ids": {
+    "staging": 3719578219,
+    "production": 3720326169
+   },
+   "price": 129,
+   "name": "1,500 Candy",
+   "candy": 1500,
+   "blurb": "A trick-or-treat bag"
+  },
+  "Candy5000": {
+   "ids": {
+    "staging": 3719578232,
+    "production": 3720326176
+   },
+   "price": 349,
+   "name": "5,000 Candy",
+   "candy": 5000,
+   "blurb": "A whole cauldron of Candy"
+  },
+  "SecondChance": {
+   "ids": {
+    "staging": 3719577782,
+    "production": 3720326178
+   },
+   "price": 25,
+   "name": "Second Chance",
+   "blurb": "Caught? Jump back into town once this night (wounded)",
+   "storePage": false
+  }
+ }
+}

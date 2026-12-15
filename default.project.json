@@ -1,0 +1,93 @@
+{
+  "name": "escape-big-mike",
+  "servePlaceIds": [0, 133834905748007],
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "Shared": {
+        "$path": "src/shared"
+      }
+    },
+
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+
+    "StarterPlayer": {
+      "$properties": {
+        "CameraMaxZoomDistance": 22,
+        "CharacterWalkSpeed": 16,
+        "EnableMouseLockOption": false
+      },
+      "StarterPlayerScripts": {
+        "Client": {
+          "$path": "src/client"
+        }
+      }
+    },
+
+    "TextChatService": {
+      "$properties": {
+        "ChatVersion": "TextChatService"
+      }
+    },
+
+    "Workspace": {
+      "$properties": {
+        "FilteringEnabled": true,
+        "StreamingEnabled": false
+      },
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Locked": true,
+          "Material": "Grass",
+          "Color": [0.17647, 0.23137, 0.14902],
+          "CFrame": [
+            0, -10, 0,
+            1, 0, 0,
+            0, 1, 0,
+            0, 0, 1
+          ],
+          "Size": [1000, 20, 1000]
+        }
+      },
+      "LobbySpawn": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Neutral": true,
+          "Duration": 0,
+          "Material": "WoodPlanks",
+          "Color": [0.41176, 0.27451, 0.17255],
+          "CFrame": [
+            0, 0.25, 238,
+            1, 0, 0,
+            0, 1, 0,
+            0, 0, 1
+          ],
+          "Size": [14, 1, 14]
+        }
+      }
+    },
+
+    "Lighting": {
+      "$properties": {
+        "Technology": "Future",
+        "GlobalShadows": true,
+        "Outlines": false,
+        "ClockTime": 0
+      }
+    },
+
+    "SoundService": {
+      "$properties": {
+        "RespectFilteringEnabled": true
+      }
+    }
+  }
+}

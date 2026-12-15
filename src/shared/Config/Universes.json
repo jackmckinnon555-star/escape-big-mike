@@ -1,0 +1,5 @@
+{
+ "note": "Mirrors game.json environments.*.universeId (shared code cannot read game.json). Keep the two in step; 0 = not created yet.",
+ "staging": 10770892883,
+ "production": 10772075445
+}
